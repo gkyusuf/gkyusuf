@@ -1,23 +1,46 @@
 # Yusuf Gök
 
-B.S. candidate, Information Systems and Technologies (CTIS), Yeditepe University.
+**Software Developer · Co-Founder at e-Koç**
 
-Product and engineering work on education platforms.
+Building digital products with a focus on software architecture, product engineering, and user experience.
 
-## Selected work
+B.S. candidate in Information Systems and Technologies (CTIS), Yeditepe University.
 
-**e-Koç** — Cross-platform EdTech system and multi-tenant coach management platform
+## Selected Work
 
-- Web: [ekocapp.com.tr](https://ekocapp.com.tr)
-- Mobile: [Google Play](https://play.google.com/store/apps/details?id=com.ekoc.e_koc) · [App Store](https://apps.apple.com/tr/app/e-ko%C3%A7-yks-takip-ve-analiz/id6757975623) — 10,000+ installs
-- Role: full-stack development (coach dashboard, backend integrations, mobile app)
-- Details: [product-case-studies](https://github.com/gkyusuf/product-case-studies/blob/main/case-studies/ekoc.md)
+### e-Koç
 
-**İskan Aydeniz** — career guidance center website (freelance)
+Cross-platform EdTech platform and multi-tenant coach management system.
 
-- Live: [iskanaydeniz.com](https://iskanaydeniz.com)
-- Role: end-to-end delivery
-- Details: [product-case-studies](https://github.com/gkyusuf/product-case-studies/blob/main/case-studies/iskan-aydeniz.md)
+- Co-Founder & Lead Developer
+- 10,000+ mobile app installs
+- Tech Istanbul Pre-Incubation Program
+
+[Website](https://ekocapp.com.tr) · [Google Play](https://play.google.com/store/apps/details?id=com.ekoc.e_koc) · [App Store](https://apps.apple.com/tr/app/e-ko%C3%A7-yks-takip-ve-analiz/id6757975623) · [Case Study](https://github.com/gkyusuf/product-case-studies/blob/main/case-studies/ekoc.md)
+
+### Vona City İnşaat
+
+Corporate real estate website, content management system, and brand identity.
+
+- End-to-end design and development (freelance)
+- Astro, Sanity CMS, Cloudflare Pages
+
+[Website](https://vonacityinsaat.com) · [Case Study](https://github.com/gkyusuf/product-case-studies/blob/main/case-studies/vonacity-insaat.md)
+
+### İskan Aydeniz
+
+Corporate website for a career guidance and educational consultancy center.
+
+- End-to-end project delivery (freelance)
+
+[Website](https://iskanaydeniz.com) · [Case Study](https://github.com/gkyusuf/product-case-studies/blob/main/case-studies/iskan-aydeniz.md)
+
+## Technical Focus
+
+- **Mobile:** Flutter, Dart
+- **Web:** JavaScript, Astro, Tailwind CSS
+- **Backend:** Node.js, Supabase, PostgreSQL
+- **Architecture:** REST APIs, offline-first systems, multi-tenant applications
 
 ## Contact
 
